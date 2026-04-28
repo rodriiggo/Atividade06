@@ -1,0 +1,88 @@
+				  			PESQUISA
+
+
+
+O que é Bootstrap?
+
+
+
+&#x09;O Bootstrap é um framework de código aberto e front-end, originalmente concebido por desenvolvedores do Twitter. Ele consiste em uma vasta biblioteca de componentes baseados em HTML, CSS e JavaScript, servindo como um arcabouço para o desenvolvimento célere de interfaces web. Sua premissa é oferecer padrões pré-definidos que garantem consistência visual e funcional.
+
+
+
+
+
+Diferença entre CSS Puro e Bootstrap
+
+
+
+CSS Puro: Exige que o desenvolvedor redija cada regra de estilização, seletor e comportamento visual do zero. Oferece controle absoluto, porém demanda maior dilação temporal e esforço manual.
+
+
+
+Bootstrap: Funciona como um acervo de classes utilitárias e componentes prontos. Em vez de escrever propriedades CSS, o desenvolvedor aplica classes diretamente no HTML (ex: class="btn btn-primary"), acelerando exponencialmente a produção.
+
+
+
+
+
+Vantagens de utilizar Bootstrap
+
+
+
+Celeridade de Desenvolvimento:** Reduz drasticamente o tempo de codificação de componentes comuns.
+
+
+
+Consistência Visual: Garante que todos os elementos mantenham uma estética uniforme em todo o projeto.
+
+
+
+Grade Flexível (Grid System): Facilita a organização de layouts complexos de forma intuitiva.
+
+
+
+Extensa Documentação: Possui uma base de conhecimento vasta e suporte da comunidade global.
+
+
+
+Compatibilidade Cross-browser: Minimiza erros de renderização entre diferentes navegadores (Chrome, Firefox, Safari).
+
+
+
+
+
+O que significa uma página responsiva
+
+
+
+Uma página é considerada responsiva quando sua arquitetura estrutural possui a capacidade de se metamorfosear e adaptar-se fluidamente ao tamanho da tela em que é exibida. Isso garante que o conteúdo seja perfeitamente legível e funcional tanto em monitores de alta resolução quanto em dispositivos móveis (smartphones e tablets), sem a necessidade de versões distintas do sítio eletrônico.
+
+
+
+5 Classes do Bootstrap e suas Funções
+
+
+
+container: Estabelece uma margem horizontal e centraliza o conteúdo, servindo como o invólucro básico do sistema de grades.
+
+
+
+row: Atua como um contêiner para colunas, assegurando o alinhamento horizontal e corrigindo o preenchimento das mesmas.
+
+
+
+col: Define a largura de um elemento dentro do sistema de 12 colunas do Bootstrap, permitindo o ajuste proporcional do layout.
+
+
+
+btn: Estiliza um elemento (como <button> ou <a>) para que assuma a aparência e o comportamento de um botão padronizado.
+
+
+
+d-flex: Aplica o modelo de caixa flexível (Flexbox), permitindo alinhar e distribuir elementos internos com precisão cirúrgica.
+
+
+
+
+
